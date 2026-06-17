@@ -1,0 +1,976 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00B2E6FCBF2F6A58114D6B9A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A61C9FFDED2460B0C9AA07 /* ContentView.swift */; };
+		01161D946EF4B4A9D78D2630 /* StatsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99064F86E6551756D5B094 /* StatsEngine.swift */; };
+		05800D1DBD1B613B8A8E7DBC /* JaksTeamApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4135FDD44CEC7D14314F2DB2 /* JaksTeamApp.swift */; };
+		097DD9AE090923494BDB0D08 /* AppPurposeCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D918AE9594FBD8FBD9BAD132 /* AppPurposeCard.swift */; };
+		185258CCE5DA2E90E5C14240 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B282ABA14343ED144B2BAC3E /* AppRouter.swift */; };
+		1A978F1DD3DCC935283C7AD5 /* CheckInScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 930E9553BDD6815364EE05D9 /* CheckInScreen.swift */; };
+		1DB2E8148BD79C80CF205F63 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58F30F64B5BF4CB22A0574C5 /* Color+Hex.swift */; };
+		1F48ECD6E94C589CFE1473B0 /* OnboardingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C78DC6844FFDAF7A86414547 /* OnboardingState.swift */; };
+		222B5FBCFBEDA2509DA37A35 /* AnalyticsKit in Frameworks */ = {isa = PBXBuildFile; productRef = AD7EB73EB6865DFDA7DF909A /* AnalyticsKit */; };
+		2232C2CA12225442BE0AB3DB /* CrumbStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBEA3AEF974E74FA902BAC8E /* CrumbStatus.swift */; };
+		23D0FE634496686D0E5850CA /* Date+Relative.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11FA886CD78DB08A8A42CD18 /* Date+Relative.swift */; };
+		275FE08DF84EC0830F1F1042 /* OnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C08765455984F594DDB4C7B /* OnboardingScreen.swift */; };
+		288E2E3B497D960B750B2AF6 /* JaksTeamWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E1126E0425EFC0268D3C18D /* JaksTeamWidgetsBundle.swift */; };
+		28AED0E0EB7951E2C290CA23 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E89C3B626A9E97DCDA18CB9 /* Haptics.swift */; };
+		2967A5446304B51FD532BFAC /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 16CE6170BD42B50332061DE3 /* FirebaseCore */; };
+		47706432A1A3BE099493627F /* BreadcrumbCountdownLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2376DAB9D82AF74C0664AAA3 /* BreadcrumbCountdownLiveActivity.swift */; };
+		49B4CF7BF812512A350AC4C9 /* DropCreationScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89966D0A1602CECE86914F3E /* DropCreationScreen.swift */; };
+		4BA0571B6877F35ED9D49E99 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C7C80F9CDE103670F6CEAD16 /* Assets.xcassets */; };
+		5057F0022ED64D327F6192DF /* JaksTeamWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 6C08A49B4DB6E15AF17DC3D0 /* JaksTeamWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		54005DFE111B8D8536870AD9 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 061D7A87967A6FFEF406994F /* AppTheme.swift */; };
+		563B9F1968E51E852C086E73 /* AsyncImageRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F342E8194CFC4465E0C339 /* AsyncImageRenderer.swift */; };
+		5B50D083A0101F4CF22B9DEA /* StatsMocks.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1DB56769863398E9A3A33E /* StatsMocks.swift */; };
+		5C38E85DD9F2FB5A1B22C41B /* Crumb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 868D3FE8554F1A48B9B112E6 /* Crumb.swift */; };
+		5F451433445E401FA111A22C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 86612CF647EBFB9D58F11260 /* PrivacyInfo.xcprivacy */; };
+		615BBFA9B5BB007D0B6C3334 /* PhotoComparison.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC4A7F1AA26FD49B9A78F088 /* PhotoComparison.swift */; };
+		64E94F4D88308246BE237785 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE2E1432E246E78F1F35FEE1 /* LocationManager.swift */; };
+		657924DF9691FD647B24D225 /* TestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60AF3917970A00A7CFD3349A /* TestSupport.swift */; };
+		668AF0556D8EBAEBD01AD962 /* PhotoComparisonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933F86CB0193A1799005E5A1 /* PhotoComparisonTests.swift */; };
+		66FFC23FC0AF46806C2EE498 /* FriendBet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63497BC6A278CB5C6EC68D0B /* FriendBet.swift */; };
+		68DC406E242488DA1D7F8268 /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB454A826F2143133C36ACC1 /* StoreManager.swift */; };
+		6AEA4C76DEF702007765469B /* PhotoComparisonEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36C850AEC4C499EC76CECF5 /* PhotoComparisonEngine.swift */; };
+		6E91341778F1CC572B9D7632 /* JaksTeamStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9946625FD28602A724A6B9D1 /* JaksTeamStoreTests.swift */; };
+		723AC7BE463EA6F2E719B33B /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02CE524481791EB1097A949B /* StatCard.swift */; };
+		72B80FE0E11CC4F8597D409E /* BreadcrumbDetailScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 803FF5F0E83EAE119122CA0C /* BreadcrumbDetailScreen.swift */; };
+		75660582DA733F89703B21E9 /* CrumbRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43DC457FA588BCDB53967FBD /* CrumbRow.swift */; };
+		7B5C5E9A3AD7BFD84BBBE6CD /* JaksTeamExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D019BAB7341772B9C80CC211 /* JaksTeamExporter.swift */; };
+		8E06A7E2E0B7E80B2152E515 /* BreadcrumbCountdownAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FAE35AB7AE3272A1315BDAC /* BreadcrumbCountdownAttributes.swift */; };
+		98CE8ACE49F1E57109638444 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58F30F64B5BF4CB22A0574C5 /* Color+Hex.swift */; };
+		9BEE067276C888993E14B0E8 /* ScreenBackdrop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B68AF6485790BC52DCA4DF7 /* ScreenBackdrop.swift */; };
+		9C14474628022AEAD6B1C466 /* CountdownTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E502A3DA4518CF2312EEE5D /* CountdownTimer.swift */; };
+		9C74B3123688A2A7503AC57D /* FriendBetsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62DE9BD6820CD8707A107EF9 /* FriendBetsScreen.swift */; };
+		9FB0408128F8A85FB4E28FD5 /* SafariLegalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = D328026590DC0BC7F313D398 /* SafariLegalLink.swift */; };
+		A15E8311B518AE0B246DD99A /* ProfileScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD4A7E6F5F4B746C9C57D4C1 /* ProfileScreen.swift */; };
+		A3706472C77FC1751CE3B2FF /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4B5EB229342322CCFEB0AE /* NotificationService.swift */; };
+		AA91CBDEDD3CA4D0309D06E7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D6C0C7FEF68009C897FC6D7 /* AppDelegate.swift */; };
+		AB75B0B30982959C2BCA71EF /* BreadcrumbCountdownAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FAE35AB7AE3272A1315BDAC /* BreadcrumbCountdownAttributes.swift */; };
+		B20661EF7B75C115E0CB7E95 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FF306629F1AE879C433ADC6 /* CameraPicker.swift */; };
+		B5677A66C8AD95C434974D38 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA771AC4C0BB8E6E4275738E /* GlassCard.swift */; };
+		B595BE124A792220F05A70CE /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7A3959D08C1CCE9B9A27832 /* LiveActivityManager.swift */; };
+		C5E449B45B77FF2EDAB443B8 /* StatsDashboardScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4825FB104D3476FFEAB361D0 /* StatsDashboardScreen.swift */; };
+		C7A504138956463751387ABD /* UserStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00356918BB3BFE04CE351FE /* UserStats.swift */; };
+		D228CBAECC6716038D99B11E /* HistoryArchiveScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AC5252B2BD23434D4E1DA3A /* HistoryArchiveScreen.swift */; };
+		DA3FB3F5ACCDC69C8C5BA259 /* ScreenshotDemoSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 808049C1955C498645EE7049 /* ScreenshotDemoSeeder.swift */; };
+		E604B00BA12AE2543D80589E /* LegalDocuments.swift in Sources */ = {isa = PBXBuildFile; fileRef = A40CE4D150610F1FD61D212F /* LegalDocuments.swift */; };
+		E6B9E47292F06542CB7CD9B7 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3706268687805D434D8E96A3 /* GoogleService-Info.plist */; };
+		EB2D379E9DE141828A32746B /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A2A391C7AA3C9D1670D897 /* SettingsStore.swift */; };
+		F0B612EEFD755E75E2B5691B /* ActiveCasesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35D611C170B8A6B234F50405 /* ActiveCasesScreen.swift */; };
+		F0D39BA889B9B1425DBDECD5 /* JaksTeamMocks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C90E013297905B8E966E147 /* JaksTeamMocks.swift */; };
+		F0F3A689555C4D1AE3FCC92A /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23DA4B40F59AA4EBCF7F1B82 /* ShareSheet.swift */; };
+		F138AAC613CC5C0EF4A107CB /* SwiftDataPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373E792BDBC374CF39561943 /* SwiftDataPersistenceTests.swift */; };
+		F32DA5F6B081C9D8CE231B42 /* JaksTeamModelContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00A830A620C05BC1711BB79 /* JaksTeamModelContainer.swift */; };
+		F3FDDEC98DF3492788ACE1CB /* ProUpgradeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062159DD2C234D4A55E54B13 /* ProUpgradeScreen.swift */; };
+		F708C025046600A7E86368BE /* JaksTeamStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CEF13E720DD94329BF701E8 /* JaksTeamStore.swift */; };
+		FA93527285C95BC21CB0B8F5 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 061D7A87967A6FFEF406994F /* AppTheme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DA9FF5FE41DE9830B4CFCB95 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF5E8EEA6D211E6CFBA40779 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B1211DBEB4AA1F296CBB35D3;
+			remoteInfo = JaksTeamWidgets;
+		};
+		DB08A38D23CEA9ED6539304F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CF5E8EEA6D211E6CFBA40779 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EE455C65F87987BC9E5CA063;
+			remoteInfo = JaksTeam;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7DD239D306976E259F01C5F0 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5057F0022ED64D327F6192DF /* JaksTeamWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02CE524481791EB1097A949B /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		061D7A87967A6FFEF406994F /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		062159DD2C234D4A55E54B13 /* ProUpgradeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProUpgradeScreen.swift; sourceTree = "<group>"; };
+		09234EA8288F7400504157D8 /* AnalyticsKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = AnalyticsKit; path = AnalyticsKit; sourceTree = SOURCE_ROOT; };
+		11FA886CD78DB08A8A42CD18 /* Date+Relative.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Relative.swift"; sourceTree = "<group>"; };
+		2376DAB9D82AF74C0664AAA3 /* BreadcrumbCountdownLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreadcrumbCountdownLiveActivity.swift; sourceTree = "<group>"; };
+		23DA4B40F59AA4EBCF7F1B82 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		2AC5252B2BD23434D4E1DA3A /* HistoryArchiveScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryArchiveScreen.swift; sourceTree = "<group>"; };
+		35D611C170B8A6B234F50405 /* ActiveCasesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveCasesScreen.swift; sourceTree = "<group>"; };
+		3706268687805D434D8E96A3 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		373E792BDBC374CF39561943 /* SwiftDataPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataPersistenceTests.swift; sourceTree = "<group>"; };
+		3C90E013297905B8E966E147 /* JaksTeamMocks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JaksTeamMocks.swift; sourceTree = "<group>"; };
+		3D6C0C7FEF68009C897FC6D7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3FF306629F1AE879C433ADC6 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		4135FDD44CEC7D14314F2DB2 /* JaksTeamApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JaksTeamApp.swift; sourceTree = "<group>"; };
+		43DC457FA588BCDB53967FBD /* CrumbRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrumbRow.swift; sourceTree = "<group>"; };
+		4825FB104D3476FFEAB361D0 /* StatsDashboardScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsDashboardScreen.swift; sourceTree = "<group>"; };
+		4E89C3B626A9E97DCDA18CB9 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
+		58F30F64B5BF4CB22A0574C5 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		5D4B5EB229342322CCFEB0AE /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		5E502A3DA4518CF2312EEE5D /* CountdownTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownTimer.swift; sourceTree = "<group>"; };
+		60AF3917970A00A7CFD3349A /* TestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestSupport.swift; sourceTree = "<group>"; };
+		62DE9BD6820CD8707A107EF9 /* FriendBetsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendBetsScreen.swift; sourceTree = "<group>"; };
+		63497BC6A278CB5C6EC68D0B /* FriendBet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendBet.swift; sourceTree = "<group>"; };
+		6C08A49B4DB6E15AF17DC3D0 /* JaksTeamWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = JaksTeamWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E1126E0425EFC0268D3C18D /* JaksTeamWidgetsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JaksTeamWidgetsBundle.swift; sourceTree = "<group>"; };
+		79F342E8194CFC4465E0C339 /* AsyncImageRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsyncImageRenderer.swift; sourceTree = "<group>"; };
+		803FF5F0E83EAE119122CA0C /* BreadcrumbDetailScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreadcrumbDetailScreen.swift; sourceTree = "<group>"; };
+		808049C1955C498645EE7049 /* ScreenshotDemoSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotDemoSeeder.swift; sourceTree = "<group>"; };
+		80ECC8FC95C174072ED45453 /* JaksTeam.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = JaksTeam.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		83A2A391C7AA3C9D1670D897 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		86612CF647EBFB9D58F11260 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		868D3FE8554F1A48B9B112E6 /* Crumb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Crumb.swift; sourceTree = "<group>"; };
+		89966D0A1602CECE86914F3E /* DropCreationScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropCreationScreen.swift; sourceTree = "<group>"; };
+		8C08765455984F594DDB4C7B /* OnboardingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingScreen.swift; sourceTree = "<group>"; };
+		930E9553BDD6815364EE05D9 /* CheckInScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckInScreen.swift; sourceTree = "<group>"; };
+		933F86CB0193A1799005E5A1 /* PhotoComparisonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoComparisonTests.swift; sourceTree = "<group>"; };
+		9946625FD28602A724A6B9D1 /* JaksTeamStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JaksTeamStoreTests.swift; sourceTree = "<group>"; };
+		9B68AF6485790BC52DCA4DF7 /* ScreenBackdrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenBackdrop.swift; sourceTree = "<group>"; };
+		9C99064F86E6551756D5B094 /* StatsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsEngine.swift; sourceTree = "<group>"; };
+		9CEF13E720DD94329BF701E8 /* JaksTeamStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JaksTeamStore.swift; sourceTree = "<group>"; };
+		9FAE35AB7AE3272A1315BDAC /* BreadcrumbCountdownAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreadcrumbCountdownAttributes.swift; sourceTree = "<group>"; };
+		A40CE4D150610F1FD61D212F /* LegalDocuments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegalDocuments.swift; sourceTree = "<group>"; };
+		A7A3959D08C1CCE9B9A27832 /* LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityManager.swift; sourceTree = "<group>"; };
+		AD27D173ABFABE8EE722F9EC /* JaksTeamTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JaksTeamTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B282ABA14343ED144B2BAC3E /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		BA771AC4C0BB8E6E4275738E /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		C78DC6844FFDAF7A86414547 /* OnboardingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingState.swift; sourceTree = "<group>"; };
+		C7C80F9CDE103670F6CEAD16 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CC4A7F1AA26FD49B9A78F088 /* PhotoComparison.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoComparison.swift; sourceTree = "<group>"; };
+		CF1DB56769863398E9A3A33E /* StatsMocks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsMocks.swift; sourceTree = "<group>"; };
+		D00356918BB3BFE04CE351FE /* UserStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserStats.swift; sourceTree = "<group>"; };
+		D019BAB7341772B9C80CC211 /* JaksTeamExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JaksTeamExporter.swift; sourceTree = "<group>"; };
+		D328026590DC0BC7F313D398 /* SafariLegalLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariLegalLink.swift; sourceTree = "<group>"; };
+		D918AE9594FBD8FBD9BAD132 /* AppPurposeCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPurposeCard.swift; sourceTree = "<group>"; };
+		DD4A7E6F5F4B746C9C57D4C1 /* ProfileScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileScreen.swift; sourceTree = "<group>"; };
+		DE2E1432E246E78F1F35FEE1 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		E00A830A620C05BC1711BB79 /* JaksTeamModelContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JaksTeamModelContainer.swift; sourceTree = "<group>"; };
+		E36C850AEC4C499EC76CECF5 /* PhotoComparisonEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoComparisonEngine.swift; sourceTree = "<group>"; };
+		EB454A826F2143133C36ACC1 /* StoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
+		EBEA3AEF974E74FA902BAC8E /* CrumbStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrumbStatus.swift; sourceTree = "<group>"; };
+		F1A61C9FFDED2460B0C9AA07 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		94931FB51140049F61960A7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2967A5446304B51FD532BFAC /* FirebaseCore in Frameworks */,
+				222B5FBCFBEDA2509DA37A35 /* AnalyticsKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0394439F0149378CFA4BEDE1 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				11FA886CD78DB08A8A42CD18 /* Date+Relative.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		0A1EB12DF7F7F30D54F0F955 /* JaksTeamTests */ = {
+			isa = PBXGroup;
+			children = (
+				9946625FD28602A724A6B9D1 /* JaksTeamStoreTests.swift */,
+				933F86CB0193A1799005E5A1 /* PhotoComparisonTests.swift */,
+				373E792BDBC374CF39561943 /* SwiftDataPersistenceTests.swift */,
+				60AF3917970A00A7CFD3349A /* TestSupport.swift */,
+			);
+			path = JaksTeamTests;
+			sourceTree = "<group>";
+		};
+		3A31BAD678FA08EBB8882150 /* JaksTeam */ = {
+			isa = PBXGroup;
+			children = (
+				C5D9F0637BDCEF051B131444 /* App */,
+				D9E68787A4AA5C5C94A2D413 /* Components */,
+				0394439F0149378CFA4BEDE1 /* Extensions */,
+				77221676EC6DCD1E78C1347B /* Features */,
+				4301BE823C1464F3A8273AC6 /* Mocks */,
+				3DF8EA8B9AD2A09CD9AB53AC /* Models */,
+				58D3EF46AF6E1CA7E4C1242B /* Services */,
+				564378CDABE1653A135C7C42 /* Support */,
+				C7C80F9CDE103670F6CEAD16 /* Assets.xcassets */,
+				3706268687805D434D8E96A3 /* GoogleService-Info.plist */,
+				86612CF647EBFB9D58F11260 /* PrivacyInfo.xcprivacy */,
+			);
+			path = JaksTeam;
+			sourceTree = "<group>";
+		};
+		3DF8EA8B9AD2A09CD9AB53AC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				868D3FE8554F1A48B9B112E6 /* Crumb.swift */,
+				EBEA3AEF974E74FA902BAC8E /* CrumbStatus.swift */,
+				63497BC6A278CB5C6EC68D0B /* FriendBet.swift */,
+				E00A830A620C05BC1711BB79 /* JaksTeamModelContainer.swift */,
+				D00356918BB3BFE04CE351FE /* UserStats.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4301BE823C1464F3A8273AC6 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				3C90E013297905B8E966E147 /* JaksTeamMocks.swift */,
+				808049C1955C498645EE7049 /* ScreenshotDemoSeeder.swift */,
+				CF1DB56769863398E9A3A33E /* StatsMocks.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		564378CDABE1653A135C7C42 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				B282ABA14343ED144B2BAC3E /* AppRouter.swift */,
+				4E89C3B626A9E97DCDA18CB9 /* Haptics.swift */,
+				D019BAB7341772B9C80CC211 /* JaksTeamExporter.swift */,
+				9CEF13E720DD94329BF701E8 /* JaksTeamStore.swift */,
+				A40CE4D150610F1FD61D212F /* LegalDocuments.swift */,
+				DE2E1432E246E78F1F35FEE1 /* LocationManager.swift */,
+				C78DC6844FFDAF7A86414547 /* OnboardingState.swift */,
+				E36C850AEC4C499EC76CECF5 /* PhotoComparisonEngine.swift */,
+				83A2A391C7AA3C9D1670D897 /* SettingsStore.swift */,
+				9C99064F86E6551756D5B094 /* StatsEngine.swift */,
+				EB454A826F2143133C36ACC1 /* StoreManager.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		58D3EF46AF6E1CA7E4C1242B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A7A3959D08C1CCE9B9A27832 /* LiveActivityManager.swift */,
+				5D4B5EB229342322CCFEB0AE /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		59425810E24C6CD0253229C9 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				DD4A7E6F5F4B746C9C57D4C1 /* ProfileScreen.swift */,
+				062159DD2C234D4A55E54B13 /* ProUpgradeScreen.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		5C234633DD5587857628786E /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				8C08765455984F594DDB4C7B /* OnboardingScreen.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		5E259D4CC720AD81A960BDD4 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				09234EA8288F7400504157D8 /* AnalyticsKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		77221676EC6DCD1E78C1347B /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				BA04F7033093DE77F887DBFA /* Active */,
+				B175B04693EA0A4498551CCB /* Archive */,
+				C2A1E558DA8ACD9B35CB5DC6 /* Bets */,
+				5C234633DD5587857628786E /* Onboarding */,
+				59425810E24C6CD0253229C9 /* Profile */,
+				9D503EAD396BE85812974093 /* Stats */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		936970ACA2E9B216A9136F8D = {
+			isa = PBXGroup;
+			children = (
+				3A31BAD678FA08EBB8882150 /* JaksTeam */,
+				0A1EB12DF7F7F30D54F0F955 /* JaksTeamTests */,
+				D125BA4133D60132E5F12C8D /* JaksTeamWidgets */,
+				5E259D4CC720AD81A960BDD4 /* Packages */,
+				969F207178A1041957BED804 /* Shared */,
+				FAC3975C133BDEBAF0279123 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		969F207178A1041957BED804 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				061D7A87967A6FFEF406994F /* AppTheme.swift */,
+				9FAE35AB7AE3272A1315BDAC /* BreadcrumbCountdownAttributes.swift */,
+				58F30F64B5BF4CB22A0574C5 /* Color+Hex.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9D503EAD396BE85812974093 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				4825FB104D3476FFEAB361D0 /* StatsDashboardScreen.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		B175B04693EA0A4498551CCB /* Archive */ = {
+			isa = PBXGroup;
+			children = (
+				803FF5F0E83EAE119122CA0C /* BreadcrumbDetailScreen.swift */,
+				2AC5252B2BD23434D4E1DA3A /* HistoryArchiveScreen.swift */,
+			);
+			path = Archive;
+			sourceTree = "<group>";
+		};
+		BA04F7033093DE77F887DBFA /* Active */ = {
+			isa = PBXGroup;
+			children = (
+				35D611C170B8A6B234F50405 /* ActiveCasesScreen.swift */,
+				930E9553BDD6815364EE05D9 /* CheckInScreen.swift */,
+				89966D0A1602CECE86914F3E /* DropCreationScreen.swift */,
+			);
+			path = Active;
+			sourceTree = "<group>";
+		};
+		C2A1E558DA8ACD9B35CB5DC6 /* Bets */ = {
+			isa = PBXGroup;
+			children = (
+				62DE9BD6820CD8707A107EF9 /* FriendBetsScreen.swift */,
+			);
+			path = Bets;
+			sourceTree = "<group>";
+		};
+		C5D9F0637BDCEF051B131444 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3D6C0C7FEF68009C897FC6D7 /* AppDelegate.swift */,
+				F1A61C9FFDED2460B0C9AA07 /* ContentView.swift */,
+				4135FDD44CEC7D14314F2DB2 /* JaksTeamApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D125BA4133D60132E5F12C8D /* JaksTeamWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				2376DAB9D82AF74C0664AAA3 /* BreadcrumbCountdownLiveActivity.swift */,
+				6E1126E0425EFC0268D3C18D /* JaksTeamWidgetsBundle.swift */,
+			);
+			path = JaksTeamWidgets;
+			sourceTree = "<group>";
+		};
+		D9E68787A4AA5C5C94A2D413 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				D918AE9594FBD8FBD9BAD132 /* AppPurposeCard.swift */,
+				79F342E8194CFC4465E0C339 /* AsyncImageRenderer.swift */,
+				3FF306629F1AE879C433ADC6 /* CameraPicker.swift */,
+				5E502A3DA4518CF2312EEE5D /* CountdownTimer.swift */,
+				43DC457FA588BCDB53967FBD /* CrumbRow.swift */,
+				BA771AC4C0BB8E6E4275738E /* GlassCard.swift */,
+				CC4A7F1AA26FD49B9A78F088 /* PhotoComparison.swift */,
+				D328026590DC0BC7F313D398 /* SafariLegalLink.swift */,
+				9B68AF6485790BC52DCA4DF7 /* ScreenBackdrop.swift */,
+				23DA4B40F59AA4EBCF7F1B82 /* ShareSheet.swift */,
+				02CE524481791EB1097A949B /* StatCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		FAC3975C133BDEBAF0279123 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				80ECC8FC95C174072ED45453 /* JaksTeam.app */,
+				AD27D173ABFABE8EE722F9EC /* JaksTeamTests.xctest */,
+				6C08A49B4DB6E15AF17DC3D0 /* JaksTeamWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4C73C014B10F146495219467 /* JaksTeamTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0FDCF5620CD7D37FDD7E33 /* Build configuration list for PBXNativeTarget "JaksTeamTests" */;
+			buildPhases = (
+				930AA1C343D58BEA3BA89EF0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				19ED660B8BED417A603EFEA8 /* PBXTargetDependency */,
+			);
+			name = JaksTeamTests;
+			packageProductDependencies = (
+			);
+			productName = JaksTeamTests;
+			productReference = AD27D173ABFABE8EE722F9EC /* JaksTeamTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B1211DBEB4AA1F296CBB35D3 /* JaksTeamWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 56393389695CEE92296E3A6F /* Build configuration list for PBXNativeTarget "JaksTeamWidgets" */;
+			buildPhases = (
+				FB14FEEB2FFC2214AA75561E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JaksTeamWidgets;
+			packageProductDependencies = (
+			);
+			productName = JaksTeamWidgets;
+			productReference = 6C08A49B4DB6E15AF17DC3D0 /* JaksTeamWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		EE455C65F87987BC9E5CA063 /* JaksTeam */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE90BFDC0EEA3D5DA6C273D2 /* Build configuration list for PBXNativeTarget "JaksTeam" */;
+			buildPhases = (
+				1A882B80649F175E6E961C63 /* Sources */,
+				68AEE1B826C1FCD9D4A653EF /* Resources */,
+				94931FB51140049F61960A7C /* Frameworks */,
+				7DD239D306976E259F01C5F0 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				12F2DA89B3288270E78F3748 /* PBXTargetDependency */,
+			);
+			name = JaksTeam;
+			packageProductDependencies = (
+				16CE6170BD42B50332061DE3 /* FirebaseCore */,
+				AD7EB73EB6865DFDA7DF909A /* AnalyticsKit */,
+			);
+			productName = JaksTeam;
+			productReference = 80ECC8FC95C174072ED45453 /* JaksTeam.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CF5E8EEA6D211E6CFBA40779 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B1211DBEB4AA1F296CBB35D3 = {
+						ProvisioningStyle = Automatic;
+					};
+					EE455C65F87987BC9E5CA063 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B463830808B2E0BFEA7178B7 /* Build configuration list for PBXProject "JaksTeam" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 936970ACA2E9B216A9136F8D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				216F3ECCA9E96322C11BD828 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				B6BD91E4F5FA5C8D31074043 /* XCLocalSwiftPackageReference "AnalyticsKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FAC3975C133BDEBAF0279123 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE455C65F87987BC9E5CA063 /* JaksTeam */,
+				4C73C014B10F146495219467 /* JaksTeamTests */,
+				B1211DBEB4AA1F296CBB35D3 /* JaksTeamWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		68AEE1B826C1FCD9D4A653EF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4BA0571B6877F35ED9D49E99 /* Assets.xcassets in Resources */,
+				E6B9E47292F06542CB7CD9B7 /* GoogleService-Info.plist in Resources */,
+				5F451433445E401FA111A22C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A882B80649F175E6E961C63 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0B612EEFD755E75E2B5691B /* ActiveCasesScreen.swift in Sources */,
+				AA91CBDEDD3CA4D0309D06E7 /* AppDelegate.swift in Sources */,
+				097DD9AE090923494BDB0D08 /* AppPurposeCard.swift in Sources */,
+				185258CCE5DA2E90E5C14240 /* AppRouter.swift in Sources */,
+				54005DFE111B8D8536870AD9 /* AppTheme.swift in Sources */,
+				563B9F1968E51E852C086E73 /* AsyncImageRenderer.swift in Sources */,
+				8E06A7E2E0B7E80B2152E515 /* BreadcrumbCountdownAttributes.swift in Sources */,
+				72B80FE0E11CC4F8597D409E /* BreadcrumbDetailScreen.swift in Sources */,
+				B20661EF7B75C115E0CB7E95 /* CameraPicker.swift in Sources */,
+				1A978F1DD3DCC935283C7AD5 /* CheckInScreen.swift in Sources */,
+				1DB2E8148BD79C80CF205F63 /* Color+Hex.swift in Sources */,
+				00B2E6FCBF2F6A58114D6B9A /* ContentView.swift in Sources */,
+				9C14474628022AEAD6B1C466 /* CountdownTimer.swift in Sources */,
+				5C38E85DD9F2FB5A1B22C41B /* Crumb.swift in Sources */,
+				75660582DA733F89703B21E9 /* CrumbRow.swift in Sources */,
+				2232C2CA12225442BE0AB3DB /* CrumbStatus.swift in Sources */,
+				23D0FE634496686D0E5850CA /* Date+Relative.swift in Sources */,
+				49B4CF7BF812512A350AC4C9 /* DropCreationScreen.swift in Sources */,
+				66FFC23FC0AF46806C2EE498 /* FriendBet.swift in Sources */,
+				9C74B3123688A2A7503AC57D /* FriendBetsScreen.swift in Sources */,
+				B5677A66C8AD95C434974D38 /* GlassCard.swift in Sources */,
+				28AED0E0EB7951E2C290CA23 /* Haptics.swift in Sources */,
+				D228CBAECC6716038D99B11E /* HistoryArchiveScreen.swift in Sources */,
+				05800D1DBD1B613B8A8E7DBC /* JaksTeamApp.swift in Sources */,
+				7B5C5E9A3AD7BFD84BBBE6CD /* JaksTeamExporter.swift in Sources */,
+				F0D39BA889B9B1425DBDECD5 /* JaksTeamMocks.swift in Sources */,
+				F32DA5F6B081C9D8CE231B42 /* JaksTeamModelContainer.swift in Sources */,
+				F708C025046600A7E86368BE /* JaksTeamStore.swift in Sources */,
+				E604B00BA12AE2543D80589E /* LegalDocuments.swift in Sources */,
+				B595BE124A792220F05A70CE /* LiveActivityManager.swift in Sources */,
+				64E94F4D88308246BE237785 /* LocationManager.swift in Sources */,
+				A3706472C77FC1751CE3B2FF /* NotificationService.swift in Sources */,
+				275FE08DF84EC0830F1F1042 /* OnboardingScreen.swift in Sources */,
+				1F48ECD6E94C589CFE1473B0 /* OnboardingState.swift in Sources */,
+				615BBFA9B5BB007D0B6C3334 /* PhotoComparison.swift in Sources */,
+				6AEA4C76DEF702007765469B /* PhotoComparisonEngine.swift in Sources */,
+				F3FDDEC98DF3492788ACE1CB /* ProUpgradeScreen.swift in Sources */,
+				A15E8311B518AE0B246DD99A /* ProfileScreen.swift in Sources */,
+				9FB0408128F8A85FB4E28FD5 /* SafariLegalLink.swift in Sources */,
+				9BEE067276C888993E14B0E8 /* ScreenBackdrop.swift in Sources */,
+				DA3FB3F5ACCDC69C8C5BA259 /* ScreenshotDemoSeeder.swift in Sources */,
+				EB2D379E9DE141828A32746B /* SettingsStore.swift in Sources */,
+				F0F3A689555C4D1AE3FCC92A /* ShareSheet.swift in Sources */,
+				723AC7BE463EA6F2E719B33B /* StatCard.swift in Sources */,
+				C5E449B45B77FF2EDAB443B8 /* StatsDashboardScreen.swift in Sources */,
+				01161D946EF4B4A9D78D2630 /* StatsEngine.swift in Sources */,
+				5B50D083A0101F4CF22B9DEA /* StatsMocks.swift in Sources */,
+				68DC406E242488DA1D7F8268 /* StoreManager.swift in Sources */,
+				C7A504138956463751387ABD /* UserStats.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		930AA1C343D58BEA3BA89EF0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E91341778F1CC572B9D7632 /* JaksTeamStoreTests.swift in Sources */,
+				668AF0556D8EBAEBD01AD962 /* PhotoComparisonTests.swift in Sources */,
+				F138AAC613CC5C0EF4A107CB /* SwiftDataPersistenceTests.swift in Sources */,
+				657924DF9691FD647B24D225 /* TestSupport.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB14FEEB2FFC2214AA75561E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA93527285C95BC21CB0B8F5 /* AppTheme.swift in Sources */,
+				AB75B0B30982959C2BCA71EF /* BreadcrumbCountdownAttributes.swift in Sources */,
+				47706432A1A3BE099493627F /* BreadcrumbCountdownLiveActivity.swift in Sources */,
+				98CE8ACE49F1E57109638444 /* Color+Hex.swift in Sources */,
+				288E2E3B497D960B750B2AF6 /* JaksTeamWidgetsBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		12F2DA89B3288270E78F3748 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B1211DBEB4AA1F296CBB35D3 /* JaksTeamWidgets */;
+			targetProxy = DA9FF5FE41DE9830B4CFCB95 /* PBXContainerItemProxy */;
+		};
+		19ED660B8BED417A603EFEA8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EE455C65F87987BC9E5CA063 /* JaksTeam */;
+			targetProxy = DB08A38D23CEA9ED6539304F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		17885387A70A18326C683E39 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4D5E18AD00C9FD396831F06F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.BichNgocPhamThi.JaksTeam.tests;
+				PRODUCT_NAME = JaksTeamTests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JaksTeam.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JaksTeam";
+			};
+			name = Debug;
+		};
+		5187DD1CB3C8D35588C7BC87 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/JaksTeamWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = JaksTeamWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BichNgocPhamThi.JaksTeam.widgets;
+				PRODUCT_NAME = JaksTeamWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		74F1CA28DA89E6229F32C39E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/JaksTeam.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = JaksTeam;
+				INFOPLIST_KEY_NSCameraUsageDescription = "JaksTeam needs the camera to photograph places you drop and return to.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "JaksTeam monitors places you dropped breadcrumbs so it can remind you when you return.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "JaksTeam uses your location to mark where you dropped a breadcrumb and verify your return.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "JaksTeam can import a photo from your library when a camera is unavailable.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = location;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BichNgocPhamThi.JaksTeam;
+				PRODUCT_NAME = JaksTeam;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		915DF01A623BD36163A1D172 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.BichNgocPhamThi.JaksTeam.tests;
+				PRODUCT_NAME = JaksTeamTests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JaksTeam.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JaksTeam";
+			};
+			name = Release;
+		};
+		BBC99EA276DE061E8EA7FF59 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/JaksTeam.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = JaksTeam;
+				INFOPLIST_KEY_NSCameraUsageDescription = "JaksTeam needs the camera to photograph places you drop and return to.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "JaksTeam monitors places you dropped breadcrumbs so it can remind you when you return.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "JaksTeam uses your location to mark where you dropped a breadcrumb and verify your return.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "JaksTeam can import a photo from your library when a camera is unavailable.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = location;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BichNgocPhamThi.JaksTeam;
+				PRODUCT_NAME = JaksTeam;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C5E31F3ADF6225F69B26CA52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F798A18F58F46ADE0E44E069 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/JaksTeamWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = JaksTeamWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.BichNgocPhamThi.JaksTeam.widgets;
+				PRODUCT_NAME = JaksTeamWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		56393389695CEE92296E3A6F /* Build configuration list for PBXNativeTarget "JaksTeamWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5187DD1CB3C8D35588C7BC87 /* Debug */,
+				F798A18F58F46ADE0E44E069 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AA0FDCF5620CD7D37FDD7E33 /* Build configuration list for PBXNativeTarget "JaksTeamTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D5E18AD00C9FD396831F06F /* Debug */,
+				915DF01A623BD36163A1D172 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B463830808B2E0BFEA7178B7 /* Build configuration list for PBXProject "JaksTeam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17885387A70A18326C683E39 /* Debug */,
+				C5E31F3ADF6225F69B26CA52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BE90BFDC0EEA3D5DA6C273D2 /* Build configuration list for PBXNativeTarget "JaksTeam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74F1CA28DA89E6229F32C39E /* Debug */,
+				BBC99EA276DE061E8EA7FF59 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B6BD91E4F5FA5C8D31074043 /* XCLocalSwiftPackageReference "AnalyticsKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = AnalyticsKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		216F3ECCA9E96322C11BD828 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		16CE6170BD42B50332061DE3 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 216F3ECCA9E96322C11BD828 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		AD7EB73EB6865DFDA7DF909A /* AnalyticsKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AnalyticsKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CF5E8EEA6D211E6CFBA40779 /* Project object */;
+}

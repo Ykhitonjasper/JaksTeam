@@ -1,0 +1,132 @@
+name: JaksTeam
+options:
+  bundleIdPrefix: com.BichNgocPhamThi
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  generateEmptyDirectories: false
+
+packages:
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: "11.0.0"
+  AnalyticsKit:
+    path: AnalyticsKit
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SWIFT_STRICT_CONCURRENCY: complete
+
+targets:
+  JaksTeam:
+    type: application
+    platform: iOS
+    sources:
+      - path: JaksTeam
+        excludes:
+          - "**/*.xctestplan"
+          - GoogleService-Info.plist
+      - path: Shared
+      - path: JaksTeam/GoogleService-Info.plist
+        buildPhase: resources
+    dependencies:
+      - target: JaksTeamWidgets
+        embed: true
+      - package: Firebase
+        product: FirebaseCore
+      - package: AnalyticsKit
+    settings:
+      base:
+        PRODUCT_NAME: JaksTeam
+        PRODUCT_BUNDLE_IDENTIFIER: com.BichNgocPhamThi.JaksTeam
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: YES
+        ENABLE_PREVIEWS: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        INFOPLIST_KEY_CFBundleDisplayName: JaksTeam
+        INFOPLIST_KEY_NSSupportsLiveActivities: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: JaksTeam uses your location to mark where you dropped a breadcrumb and verify your return.
+        INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription: JaksTeam monitors places you dropped breadcrumbs so it can remind you when you return.
+        INFOPLIST_KEY_UIBackgroundModes: location
+        INFOPLIST_KEY_NSCameraUsageDescription: JaksTeam needs the camera to photograph places you drop and return to.
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: JaksTeam can import a photo from your library when a camera is unavailable.
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+        Release:
+          SWIFT_COMPILATION_MODE: wholemodule
+          VALIDATE_PRODUCT: YES
+    entitlements:
+      path: Config/JaksTeam.entitlements
+
+  JaksTeamWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: JaksTeamWidgets
+        excludes:
+          - Info.plist
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_NAME: JaksTeamWidgets
+        PRODUCT_BUNDLE_IDENTIFIER: com.BichNgocPhamThi.JaksTeam.widgets
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        INFOPLIST_FILE: JaksTeamWidgets/Info.plist
+        SKIP_INSTALL: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+    entitlements:
+      path: Config/JaksTeamWidgets.entitlements
+
+  JaksTeamTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: JaksTeamTests
+    dependencies:
+      - target: JaksTeam
+    settings:
+      base:
+        PRODUCT_NAME: JaksTeamTests
+        PRODUCT_BUNDLE_IDENTIFIER: com.BichNgocPhamThi.JaksTeam.tests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_EMIT_LOC_STRINGS: NO
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/JaksTeam.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JaksTeam"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        TARGETED_DEVICE_FAMILY: "1"
+
+schemes:
+  JaksTeam:
+    build:
+      targets:
+        JaksTeam: all
+        JaksTeamWidgets: all
+        JaksTeamTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - JaksTeamTests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release
