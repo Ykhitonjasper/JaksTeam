@@ -3,7 +3,6 @@ import SwiftUI
 struct ProfileScreen: View {
     @EnvironmentObject private var store: JaksTeamStore
     @EnvironmentObject private var settingsStore: SettingsStore
-    @EnvironmentObject private var storeManager: StoreManager
     @EnvironmentObject private var locationManager: LocationManager
     @EnvironmentObject private var notificationService: NotificationService
     @EnvironmentObject private var liveActivityManager: LiveActivityManager
@@ -11,9 +10,7 @@ struct ProfileScreen: View {
     @State private var showDeleteConfirmation = false
     @State private var showExporter = false
     @State private var exportURL: URL?
-    @State private var showPurchaseAlert = false
     @State private var showExportError = false
-    @State private var isPurchasing = false
 
     private var stats: UserStats { store.userStats }
 
@@ -23,7 +20,6 @@ struct ProfileScreen: View {
 
             List {
                 profileHeaderSection
-                subscriptionSection
                 settingsSection
                 permissionsSection
                 aboutSection
@@ -49,18 +45,10 @@ struct ProfileScreen: View {
                 ShareSheet(items: [url])
             }
         }
-        .alert(storeManager.isProUnlocked ? "Pro unlocked" : "Purchase", isPresented: $showPurchaseAlert) {
-            Button("OK", role: .cancel) {}
-        } message: {
-            Text(storeManager.purchaseError ?? (storeManager.isProUnlocked ? "Unlimited active drops." : ""))
-        }
         .alert("Couldn't export", isPresented: $showExportError) {
             Button("OK", role: .cancel) {}
         } message: {
             Text("Try again in a moment.")
-        }
-        .onChange(of: storeManager.purchaseError) { _, error in
-            if error != nil { showPurchaseAlert = true }
         }
         .onChange(of: settingsStore.autoReturnDetection) { _, enabled in
             if enabled, locationManager.authorizationStatus == .authorizedWhenInUse {
@@ -99,55 +87,6 @@ struct ProfileScreen: View {
             }
             .listRowInsets(EdgeInsets())
             .listRowBackground(Color.clear)
-        }
-    }
-
-    private var subscriptionSection: some View {
-        Section("Pro") {
-            if storeManager.isProUnlocked {
-                HStack(spacing: 12) {
-                    Image(systemName: "checkmark.seal.fill")
-                        .font(.title2)
-                        .foregroundStyle(AppTheme.success)
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text("Pro unlocked")
-                            .font(.headline)
-                        Text("Unlimited active drops")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                    }
-                }
-            } else {
-                VStack(alignment: .leading, spacing: 8) {
-                    HStack {
-                        Label("Free plan", systemImage: "leaf")
-                            .font(.headline)
-                        Spacer()
-                        Text("\(store.activeCrumbs.count)/\(storeManager.activeBreadcrumbsLimit)")
-                            .font(.caption.bold())
-                            .foregroundStyle(.secondary)
-                    }
-                    Text("\(store.activeCrumbs.count)/\(storeManager.activeBreadcrumbsLimit) active drops on the free plan")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-
-                    NavigationLink {
-                        ProUpgradeScreen()
-                    } label: {
-                        Label("View Pro options", systemImage: "star.fill")
-                            .frame(maxWidth: .infinity)
-                    }
-                    .buttonStyle(.borderedProminent)
-                    .simultaneousGesture(TapGesture().onEnded { Haptics.tap() })
-                }
-            }
-
-            Button {
-                restorePurchases()
-            } label: {
-                Label("Restore purchases", systemImage: "arrow.clockwise")
-            }
-            .disabled(isPurchasing)
         }
     }
 
@@ -366,19 +305,6 @@ struct ProfileScreen: View {
         case .authorizedAlways, .authorizedWhenInUse: .granted
         case .notDetermined: .pending
         default: .denied
-        }
-    }
-
-    private func restorePurchases() {
-        isPurchasing = true
-        Task {
-            await storeManager.restorePurchases()
-            isPurchasing = false
-            if storeManager.isProUnlocked {
-                Haptics.success()
-            } else if storeManager.purchaseError != nil {
-                showPurchaseAlert = true
-            }
         }
     }
 

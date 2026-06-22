@@ -6,7 +6,6 @@ struct DropCreationScreen: View {
     @EnvironmentObject private var store: JaksTeamStore
     @EnvironmentObject private var locationManager: LocationManager
     @EnvironmentObject private var settingsStore: SettingsStore
-    @EnvironmentObject private var storeManager: StoreManager
     @Environment(\.dismiss) private var dismiss
 
     @State private var title = ""
@@ -23,18 +22,10 @@ struct DropCreationScreen: View {
         title.trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
-    private var atFreeLimit: Bool {
-        !storeManager.isProUnlocked && !store.canCreateBreadcrumb(isProUnlocked: false)
-    }
-
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(spacing: 16) {
-                    if atFreeLimit {
-                        freeLimitCard
-                    }
-
                     photoSection
                     locationSection
                     detailsSection
@@ -99,28 +90,6 @@ struct DropCreationScreen: View {
         !trimmedTitle.isEmpty
             && photoData != nil
             && locationManager.lastLocation != nil
-            && store.canCreateBreadcrumb(isProUnlocked: storeManager.isProUnlocked)
-    }
-
-    private var freeLimitCard: some View {
-        GlassCard {
-            VStack(alignment: .leading, spacing: 10) {
-                Label("Free limit reached", systemImage: "lock.fill")
-                    .font(.headline)
-                    .foregroundStyle(AppTheme.warning)
-                Text("\(store.activeCrumbs.count)/\(storeManager.activeBreadcrumbsLimit) active drops — finish one or unlock Pro.")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-
-                NavigationLink {
-                    ProUpgradeScreen()
-                } label: {
-                    Label("View Pro options", systemImage: "star.fill")
-                        .frame(maxWidth: .infinity)
-                }
-                .buttonStyle(.borderedProminent)
-            }
-        }
     }
 
     @ViewBuilder
@@ -304,11 +273,6 @@ struct DropCreationScreen: View {
                     title: "GPS location",
                     icon: "location"
                 )
-                readinessRow(
-                    met: store.canCreateBreadcrumb(isProUnlocked: storeManager.isProUnlocked),
-                    title: storeManager.isProUnlocked ? "Pro — unlimited" : "Within free limit",
-                    icon: "checkmark.seal"
-                )
             }
         }
     }
@@ -329,12 +293,6 @@ struct DropCreationScreen: View {
     }
 
     private func createBreadcrumb() {
-        guard !atFreeLimit else {
-            errorText = "Free limit reached. Complete a drop or unlock Pro."
-            showError = true
-            Haptics.error()
-            return
-        }
         guard let location = locationManager.lastLocation else {
             errorText = "Location unavailable. Try moving outdoors or refresh location."
             showError = true

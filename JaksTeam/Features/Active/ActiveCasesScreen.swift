@@ -2,7 +2,6 @@ import SwiftUI
 
 struct ActiveCasesScreen: View {
     @EnvironmentObject private var store: JaksTeamStore
-    @EnvironmentObject private var storeManager: StoreManager
     @EnvironmentObject private var liveActivityManager: LiveActivityManager
 
     @State private var showDropCreation = false
@@ -136,12 +135,6 @@ struct ActiveCasesScreen: View {
             }
             .buttonStyle(.bordered)
             .padding(.horizontal, 40)
-
-            if !storeManager.isProUnlocked {
-                Text("Unlock Pro for unlimited drops")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-            }
         }
         .padding(.vertical)
     }
@@ -170,22 +163,13 @@ struct ActiveCasesScreen: View {
     private var headerSection: some View {
         Section {
             GlassCard {
-                VStack(alignment: .leading, spacing: 10) {
-                    HStack {
-                        Label("\(store.activeCrumbs.count) of \(storeManager.isProUnlocked ? "∞" : "\(storeManager.activeBreadcrumbsLimit)") active drops", systemImage: "tray.full")
-                            .font(.subheadline.bold())
-                        Spacer()
-                        if liveActivityManager.areActivitiesEnabled, !store.activeCrumbs.isEmpty {
-                            Label("Live", systemImage: "livephoto")
-                                .font(.caption2)
-                                .foregroundStyle(AppTheme.warning)
-                        }
-                    }
-
-                    if !storeManager.isProUnlocked,
-                       store.activeCrumbs.count >= storeManager.activeBreadcrumbsLimit {
-                        Text("Unlock Pro for unlimited drops")
-                            .font(.caption)
+                HStack {
+                    Label("\(store.activeCrumbs.count) active drops", systemImage: "tray.full")
+                        .font(.subheadline.bold())
+                    Spacer()
+                    if liveActivityManager.areActivitiesEnabled, !store.activeCrumbs.isEmpty {
+                        Label("Live", systemImage: "livephoto")
+                            .font(.caption2)
                             .foregroundStyle(AppTheme.warning)
                     }
                 }

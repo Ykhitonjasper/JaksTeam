@@ -36,7 +36,6 @@
 		657924DF9691FD647B24D225 /* TestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60AF3917970A00A7CFD3349A /* TestSupport.swift */; };
 		668AF0556D8EBAEBD01AD962 /* PhotoComparisonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933F86CB0193A1799005E5A1 /* PhotoComparisonTests.swift */; };
 		66FFC23FC0AF46806C2EE498 /* FriendBet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63497BC6A278CB5C6EC68D0B /* FriendBet.swift */; };
-		68DC406E242488DA1D7F8268 /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB454A826F2143133C36ACC1 /* StoreManager.swift */; };
 		6AEA4C76DEF702007765469B /* PhotoComparisonEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36C850AEC4C499EC76CECF5 /* PhotoComparisonEngine.swift */; };
 		6E91341778F1CC572B9D7632 /* JaksTeamStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9946625FD28602A724A6B9D1 /* JaksTeamStoreTests.swift */; };
 		723AC7BE463EA6F2E719B33B /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02CE524481791EB1097A949B /* StatCard.swift */; };
@@ -68,7 +67,6 @@
 		F0F3A689555C4D1AE3FCC92A /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23DA4B40F59AA4EBCF7F1B82 /* ShareSheet.swift */; };
 		F138AAC613CC5C0EF4A107CB /* SwiftDataPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 373E792BDBC374CF39561943 /* SwiftDataPersistenceTests.swift */; };
 		F32DA5F6B081C9D8CE231B42 /* JaksTeamModelContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00A830A620C05BC1711BB79 /* JaksTeamModelContainer.swift */; };
-		F3FDDEC98DF3492788ACE1CB /* ProUpgradeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 062159DD2C234D4A55E54B13 /* ProUpgradeScreen.swift */; };
 		F708C025046600A7E86368BE /* JaksTeamStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CEF13E720DD94329BF701E8 /* JaksTeamStore.swift */; };
 		FA93527285C95BC21CB0B8F5 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 061D7A87967A6FFEF406994F /* AppTheme.swift */; };
 /* End PBXBuildFile section */
@@ -107,7 +105,6 @@
 /* Begin PBXFileReference section */
 		02CE524481791EB1097A949B /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
 		061D7A87967A6FFEF406994F /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
-		062159DD2C234D4A55E54B13 /* ProUpgradeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProUpgradeScreen.swift; sourceTree = "<group>"; };
 		09234EA8288F7400504157D8 /* AnalyticsKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = AnalyticsKit; path = AnalyticsKit; sourceTree = SOURCE_ROOT; };
 		11FA886CD78DB08A8A42CD18 /* Date+Relative.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Relative.swift"; sourceTree = "<group>"; };
 		2376DAB9D82AF74C0664AAA3 /* BreadcrumbCountdownLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreadcrumbCountdownLiveActivity.swift; sourceTree = "<group>"; };
@@ -164,7 +161,6 @@
 		DE2E1432E246E78F1F35FEE1 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
 		E00A830A620C05BC1711BB79 /* JaksTeamModelContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JaksTeamModelContainer.swift; sourceTree = "<group>"; };
 		E36C850AEC4C499EC76CECF5 /* PhotoComparisonEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoComparisonEngine.swift; sourceTree = "<group>"; };
-		EB454A826F2143133C36ACC1 /* StoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
 		EBEA3AEF974E74FA902BAC8E /* CrumbStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrumbStatus.swift; sourceTree = "<group>"; };
 		F1A61C9FFDED2460B0C9AA07 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -254,7 +250,6 @@
 				E36C850AEC4C499EC76CECF5 /* PhotoComparisonEngine.swift */,
 				83A2A391C7AA3C9D1670D897 /* SettingsStore.swift */,
 				9C99064F86E6551756D5B094 /* StatsEngine.swift */,
-				EB454A826F2143133C36ACC1 /* StoreManager.swift */,
 			);
 			path = Support;
 			sourceTree = "<group>";
@@ -272,7 +267,6 @@
 			isa = PBXGroup;
 			children = (
 				DD4A7E6F5F4B746C9C57D4C1 /* ProfileScreen.swift */,
-				062159DD2C234D4A55E54B13 /* ProUpgradeScreen.swift */,
 			);
 			path = Profile;
 			sourceTree = "<group>";
@@ -567,7 +561,6 @@
 				1F48ECD6E94C589CFE1473B0 /* OnboardingState.swift in Sources */,
 				615BBFA9B5BB007D0B6C3334 /* PhotoComparison.swift in Sources */,
 				6AEA4C76DEF702007765469B /* PhotoComparisonEngine.swift in Sources */,
-				F3FDDEC98DF3492788ACE1CB /* ProUpgradeScreen.swift in Sources */,
 				A15E8311B518AE0B246DD99A /* ProfileScreen.swift in Sources */,
 				9FB0408128F8A85FB4E28FD5 /* SafariLegalLink.swift in Sources */,
 				9BEE067276C888993E14B0E8 /* ScreenBackdrop.swift in Sources */,
@@ -578,7 +571,6 @@
 				C5E449B45B77FF2EDAB443B8 /* StatsDashboardScreen.swift in Sources */,
 				01161D946EF4B4A9D78D2630 /* StatsEngine.swift in Sources */,
 				5B50D083A0101F4CF22B9DEA /* StatsMocks.swift in Sources */,
-				68DC406E242488DA1D7F8268 /* StoreManager.swift in Sources */,
 				C7A504138956463751387ABD /* UserStats.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

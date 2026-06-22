@@ -7,7 +7,6 @@ struct JaksTeamApp: App {
     @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
     @StateObject private var router = AppRouter()
     @StateObject private var store = JaksTeamStore()
-    @StateObject private var storeManager = StoreManager()
     @StateObject private var notificationService = NotificationService()
     @StateObject private var liveActivityManager = LiveActivityManager()
     @StateObject private var locationManager = LocationManager()
@@ -20,7 +19,6 @@ struct JaksTeamApp: App {
                     ContentView()
                         .environmentObject(router)
                         .environmentObject(store)
-                        .environmentObject(storeManager)
                         .environmentObject(notificationService)
                         .environmentObject(liveActivityManager)
                         .environmentObject(locationManager)
@@ -28,9 +26,6 @@ struct JaksTeamApp: App {
                 } else {
                     OnboardingScreen()
                 }
-            }
-            .task {
-                await storeManager.loadProducts()
             }
         }
         .modelContainer(JaksTeamModelContainer.shared)

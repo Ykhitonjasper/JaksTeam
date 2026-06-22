@@ -49,11 +49,4 @@ final class JaksTeamStoreTests: XCTestCase {
         store.load()
         XCTAssertEqual(crumb.status, .missed)
     }
-
-    func testFreeLimitBlocksCreation() {
-        let store = JaksTeamStore()
-        XCTAssertTrue(store.canCreateBreadcrumb(isProUnlocked: false, freeLimit: 3))
-        XCTAssertFalse(store.canCreateBreadcrumb(isProUnlocked: false, freeLimit: 0))
-        XCTAssertTrue(store.canCreateBreadcrumb(isProUnlocked: true, freeLimit: 0))
-    }
 }

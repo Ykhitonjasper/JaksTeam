@@ -49,10 +49,6 @@ final class JaksTeamStore: ObservableObject {
         }
     }
 
-    func canCreateBreadcrumb(isProUnlocked: Bool, freeLimit: Int = 3) -> Bool {
-        isProUnlocked || activeCrumbs.count < freeLimit
-    }
-
     @discardableResult
     func addBreadcrumb(
         title: String,
